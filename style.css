@@ -1,0 +1,165 @@
+body{
+
+    margin:0;
+    overflow:hidden;
+
+    background:
+    linear-gradient(
+    to bottom,
+    #fff5f7,
+    #ffe4ec
+    );
+
+    font-family:Arial, sans-serif;
+
+    text-align:center;
+}
+
+h1{
+
+    color:#ff4f7b;
+
+    margin-top:20px;
+}
+
+.progress{
+
+    width:300px;
+
+    height:15px;
+
+    background:#ddd;
+
+    border-radius:20px;
+
+    margin:20px auto;
+
+    overflow:hidden;
+}
+
+#bar{
+
+    width:0%;
+
+    height:100%;
+
+    background:#ff4f7b;
+
+    transition:0.5s;
+}
+
+.balloon{
+
+    position:absolute;
+
+    font-size:65px;
+
+    cursor:pointer;
+
+    animation:
+    floatBalloon 10s linear forwards;
+}
+
+@keyframes floatBalloon{
+
+    from{
+        bottom:-100px;
+    }
+
+    to{
+        bottom:110vh;
+    }
+}
+
+.heart{
+
+    position:fixed;
+
+    bottom:-50px;
+
+    font-size:25px;
+
+    animation:
+    floatHeart 6s linear forwards;
+
+    pointer-events:none;
+}
+
+@keyframes floatHeart{
+
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+.confetti{
+
+    position:absolute;
+
+    width:12px;
+
+    height:12px;
+
+    background:#ff4f7b;
+
+    border-radius:50%;
+
+    transition:1s;
+}
+
+#photoContainer{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:20px auto;
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:15px;
+}
+
+.memory{
+
+    width:220px;
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.2);
+
+    animation:
+    appear 0.8s ease;
+}
+
+.hidden-photo{
+    display:none;
+}
+
+@keyframes appear{
+
+    from{
+        opacity:0;
+        transform:scale(0.5);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
